@@ -1,7 +1,7 @@
 {
-  "code": 3,
-  "name": "2.1",
-  "file": "saati-2.1.apk",
-  "sha256": "41dc6c4ea1a3246e90964d2b84ad20ff64756cfbdbdc70680a4bc6835ad5bbbe",
-  "notes": "زر تحديث من داخل التطبيق"
+  "code": 4,
+  "name": "2.2",
+  "file": "saati-2.2.apk",
+  "sha256": "58d7306ed26efa52def35fb45328ed2e45b9a82b277d706f42d18811607f23c8",
+  "notes": "مواقيت الصلاة للرياض مع تنبيه"
 }
