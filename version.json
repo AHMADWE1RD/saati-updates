@@ -1,7 +1,7 @@
 {
-  "code": 5,
-  "name": "2.3",
-  "file": "saati-2.3.apk",
-  "sha256": "d2ec687e0ee465fbea6ceffacb1e28c46a232b6e7e3e2b3cc9206a383edb1bb9",
-  "notes": "شكل جديد لصفحة التطبيقات"
+  "code": 6,
+  "name": "2.4",
+  "file": "saati-2.4.apk",
+  "sha256": "48c63efed3412f3a5d4f3db17a11dc241beb01bf3f6f4ae8a0418480898f593e",
+  "notes": "بطاقات بلون كل تطبيق، والزر العلوي يفتح تطبيقك"
 }
